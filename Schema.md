@@ -33,6 +33,8 @@ Schema for Dotify
   | Col Name   |      Data Type      |  details |
   |----------|:-------------:|------:|
   | id       |  integer          |not null, indexed
+  | email    |  string          |not null, indexed
+
   | username    |    string         | not null,
   | password_digest    | string        |   not null,
   | session_token | integer         | not null
