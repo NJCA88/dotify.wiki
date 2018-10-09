@@ -53,6 +53,13 @@ Schema for Dotify
   | album_cover | integer         | not null, foreign_key through :songs
   | album_id | integer           |  not null, indexed, foreign_key
 
+// playlist table.    songplaylist joins
+// id / u_id / name           id / playlistid / songId
+//has_many songs
+
+//playlist.find(1).songs = [100, 101]
+
+
   -Associations:
     - belongs_to :user
     - belongs_to :album
