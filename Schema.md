@@ -36,7 +36,6 @@ Schema for Dotify
   | username    |    string         | not null,
   | password_digest    | string        |   not null,
   | session_token | integer         | not null
-  | album_id | integer           |  not null, indexed, foreign_key
 
   -Associations:
     - has_many :playlists
