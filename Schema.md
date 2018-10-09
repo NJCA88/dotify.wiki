@@ -43,32 +43,6 @@ theoretical Schema for Spotify clone
 
 
 
-  # playlist (joins table)
-
-  | Col Name   |      Data Type      |  details |
-  |----------|:-------------:|------:|
-  | id       |  integer              |not null, indexed
-  | user_id   |    string         | not null,
-  | title    | string      |   not null,
-  | album_cover | integer         | not null, foreign_key through :songs
-  | album_id | integer           |  not null, indexed, foreign_key
-
-  -Associations:
-    - belongs_to :user
-    - belongs_to :album
-    - has_many :songs
-
-
-
-  <!-- # playlist
-
-  | Col Name   |      Data Type      |  details |
-  |----------|:-------------:|------:|
-  | id       |  integer              |not null, indexed
-  | user_id   |    string         | not null,
-  | title    | string      |   not null,
-  | album_cover | integer         | not null, foreign_key through :songs
-  | album_id | integer           |  not null, indexed, foreign_key -->
 
   # Album
 
