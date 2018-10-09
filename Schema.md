@@ -73,7 +73,7 @@ Schema for Dotify
   | Col Name   |      Data Type      |  details |
   |----------|:-------------:|------:|
   | id       |  integer              |not null, indexed
-  | user_id   |    string         | not null,
+  | user_id   |    integer         | not null,
   | title    | string      |   not null,
 
 
@@ -99,7 +99,7 @@ Optional:
 | Col Name   |      Data Type      |  details |
 |----------|:-------------:|------:|
 | id       |  integer              |not null, indexed
-| name   |    integer         | not null,
+| name   |    string         | not null,
 
 -Associations
   - has_many: :songs,
