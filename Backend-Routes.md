@@ -8,8 +8,7 @@
   - session
     - POST api/session  -login user
     - DELETE api/session - logout
-  - songs
-    - GET api/albums/:songId - display song page
+ 
 
   - playlists
     - GET api/playlists - display playlist index
