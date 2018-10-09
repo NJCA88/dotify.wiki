@@ -23,7 +23,6 @@ The following routes, defined in App, will render components above footer and Fo
   -  AlbumIndex
 - /album/:albumId
   -  albumShow
-- /song/:songId
-  -  songShow
 - /playlists/:playlistId
   - playlistShow
+
