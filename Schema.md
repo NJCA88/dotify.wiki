@@ -45,12 +45,14 @@ Schema for Dotify
   # `playlist` (joins table)
 
   | Col Name   |      Data Type      |  details |
-  |----------|:-------------:|------:|
+  |---------- |:-------------:|------:|
   | id       |  integer              |not null, indexed
-  | user_id   |    string         | not null,
-  | title    | string      |   not null,
-  | album_cover | integer         | not null, foreign_key through :songs
-  | album_id | integer           |  not null, indexed, foreign_key
+  | user_id      |  integer              |not null, indexed
+  | song_id      |  integer              |not null, indexed
+
+
+
+
 
 // playlist table.    songplaylist joins
 // id / u_id / name           id / playlistid / songId
