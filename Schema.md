@@ -22,7 +22,7 @@ Schema for Dotify
   | Col Name   |      Data Type      |  Details |
   |----------|:-------------:|------:|
   | id       |  integer      | not null, indexed
-  | title    |    string   | not null,
+  | name    |    string   | not null,
 
   -Associations:
     - has_many :songs through albums
