@@ -1,6 +1,6 @@
-##1. Hosting on Heroku
+- Hosting on Heroku
 
-##2. User signup / login / logout.  (Est 2 days).
+- User signup / login / logout.  (Est 2 days).
   - Users can signup, login, logout.
   - Users can sign in using a demo login.
   - Users must login in order to play music
