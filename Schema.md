@@ -1,7 +1,7 @@
 
-theoretical Schema for Spotify clone
+Schema for Dotify
 
-# Song
+# `Song`
 
 | Col Name   |      Data Type      |  Details |
 |----------|:-------------:|------:|
@@ -17,7 +17,7 @@ theoretical Schema for Spotify clone
   - has_many :playlists
 
 
-  # Artist
+  # `Artist`
 
   | Col Name   |      Data Type      |  Details |
   |----------|:-------------:|------:|
@@ -28,7 +28,7 @@ theoretical Schema for Spotify clone
     - has_many :songs through albums
     - has_many :albums
 
-  # User
+  # `User`
 
   | Col Name   |      Data Type      |  details |
   |----------|:-------------:|------:|
@@ -43,8 +43,34 @@ theoretical Schema for Spotify clone
 
 
 
+  # `playlist` (joins table)
 
-  # Album
+  | Col Name   |      Data Type      |  details |
+  |----------|:-------------:|------:|
+  | id       |  integer              |not null, indexed
+  | user_id   |    string         | not null,
+  | title    | string      |   not null,
+  | album_cover | integer         | not null, foreign_key through :songs
+  | album_id | integer           |  not null, indexed, foreign_key
+
+  -Associations:
+    - belongs_to :user
+    - belongs_to :album
+    - has_many :songs
+
+
+
+  <!-- # playlist
+
+  | Col Name   |      Data Type      |  details |
+  |----------|:-------------:|------:|
+  | id       |  integer              |not null, indexed
+  | user_id   |    string         | not null,
+  | title    | string      |   not null,
+  | album_cover | integer         | not null, foreign_key through :songs
+  | album_id | integer           |  not null, indexed, foreign_key -->
+
+  # `Album`
 
   | Col Name   |      Data Type      |  details |
   |----------|:-------------:|------:|
@@ -61,7 +87,7 @@ theoretical Schema for Spotify clone
 
 Optional:
 
-# Genre
+# `Genre`
 
 | Col Name   |      Data Type      |  details |
 |----------|:-------------:|------:|
