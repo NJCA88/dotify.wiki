@@ -84,6 +84,8 @@ Schema for Dotify
   | artist_id   |    integer         | not null, indexed
   | title    | string      |   not null,
   | album_cover | text         | not null,
+  | genre_id | integer         | not null,
+
 
   -Associations:
     - belongs_to :genre
