@@ -8,11 +8,9 @@ Schema for Dotify
 | id       |  integer      | not null, indexed
 | title    |    string   | not null,
 | track    | string        | not null,
-| genre_id | integer | not null, indexed, foreign_key
 | album_id | integer | not null, indexed, foreign_key
 
 -Associations:
-  - belongs_to :genre
   - belongs_to :album
   - has_many :playlists
 
@@ -34,7 +32,6 @@ Schema for Dotify
   |----------|:-------------:|------:|
   | id       |  integer          |not null, indexed
   | email    |  string          |not null, indexed
-
   | username    |    string         | not null,
   | password_digest    | string        |   not null,
   | session_token | integer         | not null
