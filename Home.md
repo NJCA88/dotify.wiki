@@ -1,6 +1,6 @@
 Welcome to the dotify wiki!
 
-Live page is hosted [Dotify](www.google.com) Dummy link, doens't work yet.
+Live page is hosted [Dotify](chrisatwooddotify.herokuapp.com) 
 
 [Backend Routes](https://github.com/NJCA88/dotify/wiki/Backend-Routes)
 
