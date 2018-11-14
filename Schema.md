@@ -46,8 +46,10 @@ Schema for Dotify
   | Col Name   |      Data Type      |  details |
   |---------- |:-------------:|------:|
   | id       |  integer              |not null, indexed
+  | name       |  string              |not null, indexed
+
   | user_id      |  integer              |not null, indexed
-  | song_id      |  integer              |not null, indexed
+  | song_id      |  integer              | indexed
 
 
 
